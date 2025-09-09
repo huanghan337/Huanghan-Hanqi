@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hanqi Huang | Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #fde8ec;
+      color: #333;
+      text-align: center;
+    }
+    header {
+      background: #6a1b44;
+      padding: 1rem;
+    }
+    header nav a {
+      color: white;
+      margin: 0 1rem;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .hero {
+      background: url("https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1400&q=80") center/cover;
+      color: white;
+      padding: 6rem 1rem;
+    }
+    .hero img {
+      border-radius: 50%;
+      width: 150px;
+      height: 150px;
+      border: 5px solid white;
+    }
+    section {
+      padding: 3rem 1rem;
+    }
+    .skills img {
+      width: 60px;
+      margin: 0 10px;
+    }
+    .projects {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    .project-card {
+      background: #f9c5d5;
+      padding: 1rem;
+      border-radius: 12px;
+      width: 250px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+    .music {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+    }
+    .music img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #6a1b44;
+    }
+    footer {
+      background: #6a1b44;
+      color: white;
+      padding: 1rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#music">Music</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <img src="https://images.unsplash.com/photo-1595152772835-219674b2a8a1?auto=format&fit=crop&w=400&q=80" alt="Hanqi Huang">
+    <h1>Welcome to Hanqi Huang’s Space</h1>
+    <p>Scroll down to learn more about me!</p>
+  </section>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hello! I’m Hanqi Huang. Although I’m a beginner in web development, I’m very interested in learning this skill. I’m motivated to grow as a developer and combine creativity with technology.</p>
+  </section>
+
+  <section id="skills" class="skills">
+    <h2>Skills</h2>
+    <p>Some of the tools I use:</p>
+    <p>Python | Languages | Generative AI | HTML | CSS</p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="project-card">
+        <h3>Weather App</h3>
+        <p>A simple app that shows live weather data using an API.</p>
+        <a href="#">GitHub | Demo</a>
+      </div>
+      <div class="project-card">
+        <h3>AI Chatbot</h3>
+        <p>A basic chatbot using Generative AI techniques.</p>
+        <a href="#">GitHub | Demo</a>
+      </div>
+      <div class="project-card">
+        <h3>Portfolio Website</h3>
+        <p>This very website you’re looking at—created with HTML & CSS!</p>
+        <a href="#">GitHub | Demo</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="music">
+    <h2>Music</h2>
+    <p>Some of my favorite songs to listen to:</p>
+    <div class="music">
+      <div>
+        <img src="https://images.unsplash.com/photo-1485579149621-3123dd979885?auto=format&fit=crop&w=400&q=80" alt="JVKE">
+        <p>I'm Not Okay - JVKE</p>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1517511620798-cec17d428bc0?auto=format&fit=crop&w=400&q=80" alt="Frank Sinatra">
+        <p>My Way - Francis Albert Sinatra</p>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=400&q=80" alt="Billie Eilish">
+        <p>Birds of a Feather - Billie Eilish</p>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1511376777868-611b54f68947?auto=format&fit=crop&w=400&q=80" alt="Chuck Berry">
+        <p>You Never Can Tell - Chuck Berry</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Let’s connect!</p>
+    <p><a href="https://linkedin.com">LinkedIn</a> | <a href="https://github.com">GitHub</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Hanqi Huang</p>
+  </footer>
+</body>
+</html>
